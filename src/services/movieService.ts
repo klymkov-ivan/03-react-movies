@@ -14,7 +14,7 @@ interface MovieParams {
   };
 }
 
-export async function fetchMovies(searchWord: string) {
+export async function fetchMovies(searchWord: string): Promise<Movie[]> {
   const url: string = "https://api.themoviedb.org/3/search/movie";
   const options: MovieParams = {
     params: {
